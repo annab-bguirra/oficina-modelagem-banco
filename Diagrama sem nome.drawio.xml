@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Oficina Mecânica" id="JSy2V4lwcoB1goC9Dt3C">
+    <mxGraphModel dx="860" dy="465" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Cliente&#xa;- id_cliente&#xa;- nome&#xa;- telefone" vertex="1">
+          <mxGeometry height="100" width="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Veiculo&#xa;- id_veiculo&#xa;- placa&#xa;- modelo&#xa;- id_cliente" vertex="1">
+          <mxGeometry height="110" width="180" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Ordem de Serviço&#xa;- id_os&#xa;- data_emissao&#xa;- status&#xa;- valor_total&#xa;- autorizado" vertex="1">
+          <mxGeometry height="130" width="200" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Equipe&#xa;- id_equipe" vertex="1">
+          <mxGeometry height="70" width="150" x="750" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Mecânico&#xa;- id_mecanico&#xa;- nome&#xa;- especialidade" vertex="1">
+          <mxGeometry height="110" width="180" x="750" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Serviço&#xa;- id_servico&#xa;- descricao&#xa;- valor_mao_obra" vertex="1">
+          <mxGeometry height="110" width="200" x="500" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Peça&#xa;- id_peca&#xa;- nome&#xa;- valor" vertex="1">
+          <mxGeometry height="100" width="180" x="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-8" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-1" target="eCXrvBjVdUu7faUG2fWP-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-9" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-2" target="eCXrvBjVdUu7faUG2fWP-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-10" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-3" target="eCXrvBjVdUu7faUG2fWP-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-11" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-4" target="eCXrvBjVdUu7faUG2fWP-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-12" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-3" target="eCXrvBjVdUu7faUG2fWP-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCXrvBjVdUu7faUG2fWP-13" edge="1" parent="1" source="eCXrvBjVdUu7faUG2fWP-3" target="eCXrvBjVdUu7faUG2fWP-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
